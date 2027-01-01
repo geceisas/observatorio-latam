@@ -1,7 +1,7 @@
 {
   "snapshot_id": "2026-09",
   "version": "2026.09",
-  "generated_at": "2026-12-02T02:00:40Z",
+  "generated_at": "2027-01-01T14:49:59Z",
   "zenodo_doi": "10.5281/zenodo.obs-latam-2026-09",
   "citation_apa": "Observatorio LATAM (2026). Snapshot mensual de desarrollo económico, social y ambiental de América Latina y el Caribe (Versión 2026-09) [Conjunto de datos]. Zenodo. https://doi.org/10.5281/zenodo.obs-latam-2026-09",
   "total_observations": 5257,
@@ -14,7 +14,7 @@
     "OED",
     "WLD"
   ],
-  "sha256_observations_csv": "43c31b9596d70c6cd76187ee8f29e884cde3c954a9a67beec0332b6e64e54c0c",
+  "sha256_observations_csv": "9fad7267637a0cc96e1e4b3fd24ca417fa793c2dbe64ce961628d0995029de49",
   "validation_status": "PASSED",
   "range_violations_count": 0
 }
